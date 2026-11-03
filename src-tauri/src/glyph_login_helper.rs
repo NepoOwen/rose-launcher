@@ -6,7 +6,7 @@ use std::path::Path;
 use std::time::{SystemTime, UNIX_EPOCH};
 
 const DEFAULT_BASE_URL: &str = "https://auth.trionworlds.com";
-pub const DEFAULT_USER_AGENT: &str = "Glyph (stable-251-1-a-337054)";
+pub const DEFAULT_USER_AGENT: &str = "Glyph (stable-252-1-a-339457)";
 pub const DEFAULT_TROVE_EXE_PATH: &str = r"C:\Program Files (x86)\Glyph\Games\Trove\Live\Trove_x64.exe";
 
 fn preferred_drive_letter() -> Option<char> {
